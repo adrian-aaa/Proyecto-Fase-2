@@ -1,3 +1,7 @@
 # Proyecto-Fase-2
-JGVJVJ
-MMKMKK
+
+
+nombre = input("Escriba su nombre:")
+
+
+
